@@ -1,6 +1,4 @@
 ## 重新Client
-`
-
 public class FeignRPCClient implements Client {
 
     public static final String UNDERLINE_SYMBOL = "_";
@@ -77,10 +75,8 @@ public class FeignRPCClient implements Client {
         return builder.build();
     }
 }
-`
 
 ## 将重写的类注入到spring的容器中
-` 
 
 @Bean
     @ConditionalOnClass(ILoadBalancer.class)
@@ -96,4 +92,3 @@ public class FeignRPCClient implements Client {
         //这里使用我们创建的netty客户端
         return new FeignRPCClient(client);
     }
-`
