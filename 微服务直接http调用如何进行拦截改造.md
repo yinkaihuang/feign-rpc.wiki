@@ -1,7 +1,5 @@
 ## 重新Client
 `
-test
-`
 public class FeignRPCClient implements Client {
 
     public static final String UNDERLINE_SYMBOL = "_";
@@ -78,6 +76,7 @@ public class FeignRPCClient implements Client {
         return builder.build();
     }
 }
+`
 
 ## 将重写的类注入到spring的容器中
 
