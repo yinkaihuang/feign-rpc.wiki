@@ -1,5 +1,6 @@
 ## 重新Client
-`public class FeignRPCClient implements Client {
+`
+public class FeignRPCClient implements Client {
 
     public static final String UNDERLINE_SYMBOL = "_";
     private static Logger logger = LoggerFactory.getLogger(FeignRPCClient.class);
@@ -78,7 +79,8 @@
 `
 
 ## 将重写的类注入到spring的容器中
-` @Bean
+` 
+@Bean
     @ConditionalOnClass(ILoadBalancer.class)
     public Client feignClient(CachingSpringLoadBalancerFactory cachingFactory,
                               SpringClientFactory clientFactory, RemotingClient client) {
@@ -91,4 +93,5 @@
     public Client feignClient(RemotingClient client) {
         //这里使用我们创建的netty客户端
         return new FeignRPCClient(client);
-    }`
+    }
+`
